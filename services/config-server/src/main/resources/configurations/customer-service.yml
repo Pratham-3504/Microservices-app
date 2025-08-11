@@ -1,0 +1,14 @@
+server:
+  port: 8090
+
+spring:
+  data:
+    mongodb:
+      username: pratham
+      password: pratham1744
+      host: localhost
+      port: 27017
+      database: customer
+      authentication-database: admin
+
+
